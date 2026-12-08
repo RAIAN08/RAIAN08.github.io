@@ -3,13 +3,10 @@ const buttons = Array.from(filters.querySelectorAll('button'));
 const papers = Array.from(document.querySelectorAll('.paper'));
 const status = document.querySelector('#result-count');
 
+filters.hidden = false;
 for (const button of buttons) {
-  const category = button.dataset.filter;
-  const total = category === 'All' ? papers.length : papers.filter(p => p.dataset.group === category).length;
-  const badge = button.querySelector('span');
-  if (badge) badge.textContent = String(total);
-
   button.addEventListener('click', () => {
+    const category = button.dataset.filter;
     for (const option of buttons) {
       option.setAttribute('aria-pressed', String(option === button));
     }
@@ -20,4 +17,3 @@ for (const button of buttons) {
     status.textContent = `Showing ${count} publications.`;
   });
 }
-filters.hidden = false;
