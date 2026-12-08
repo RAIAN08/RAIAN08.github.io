@@ -3,81 +3,203 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#183e34">
+  <meta name="theme-color" content="#f8fafc">
   <meta name="description" content="Qian Feng studies continual learning, machine unlearning, and self-evolving agents at Zhejiang University.">
   <title>Qian Feng · Zhejiang University</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script defer src="filters.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about">Skip to content</a>
-  <header class="mast wrap">
-    <a href="#top" class="identity" aria-label="Qian Feng, home"><span class="monogram" aria-hidden="true">qf.</span><span>Qian Feng</span></a>
-    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#publications">Publications</a><a href="#service">Service</a><a href="#interests">Interests</a></nav>
+
+  <header class="mast">
+    <div class="mast-inner wrap">
+      <a href="#top" class="identity" aria-label="Qian Feng, home">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Qian Feng</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#service">Service</a>
+        <a href="#interests">Personal</a>
+      </nav>
+    </div>
   </header>
+
   <main>
     <section id="about" class="hero" aria-labelledby="name">
       <div class="hero-inner wrap">
         <div class="intro">
-          <p class="affiliation"><span></span>Zhejiang University</p>
-          <h1 id="name">Qian <i>Feng</i></h1>
+          <p class="affiliation">Zhejiang University <span class="sep" aria-hidden="true">·</span> Ph.D. Candidate</p>
+          <h1 id="name">Qian Feng</h1>
           <p class="bio">I’m a PhD student in computer science at Zhejiang University. I study how models learn new tasks, retain what they’ve learned, and forget selected concepts. This work spans continual learning, machine unlearning, and multimodal models.</p>
           <p class="current">As a research intern in Ant Group’s Plan A program, I work with the LingDT team on post-training language models. I’m currently working on <strong>coding agents</strong> and on ways to generate and evolve the environments they learn in.</p>
-          <div class="contact"><a href="https://scholar.google.com/citations?user=wtuxDIMAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a> <a href="https://github.com/RAIAN08">GitHub <span aria-hidden="true">↗</span></a> <a href="mailto:12321051@zju.edu.cn">Email <span aria-hidden="true">↗</span></a></div>
+          <ul class="topics" aria-label="Research topics">
+            <li>Continual Learning</li>
+            <li>Machine Unlearning</li>
+            <li>Multimodal Models</li>
+            <li>Self-Evolving Agents</li>
+          </ul>
+          <div class="contact">
+            <a href="https://scholar.google.com/citations?user=wtuxDIMAAAAJ&amp;hl=en">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/></svg>
+              <span>Google Scholar</span>
+            </a>
+            <a href="https://github.com/RAIAN08">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.19-3.37-1.19-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="mailto:12321051@zju.edu.cn">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email</span>
+            </a>
+          </div>
         </div>
-        <figure class="portrait"><img width="5568" height="3712" src="assets/qian-feng-coast.jpg?v=2" alt="Qian Feng standing by the sea with his arms outstretched."></figure>
+        <figure class="portrait">
+          <img width="5568" height="3712" src="assets/qian-feng-coast.jpg?v=2" alt="Qian Feng standing by the sea with his arms outstretched.">
+        </figure>
       </div>
     </section>
+
     <section class="publications wrap" id="publications" aria-labelledby="pub-heading">
-      <div class="section-head"><h2 id="pub-heading">Selected publications</h2>
+      <div class="section-head">
+        <h2 id="pub-heading">Selected Publications</h2>
         <div class="filters" role="group" aria-label="Filter publications" hidden>
-          <button type="button" aria-pressed="true" data-filter="All">All <span>8</span></button><button type="button" aria-pressed="false" data-filter="Journals">Journals</button><button type="button" aria-pressed="false" data-filter="Conferences">Conferences</button><button type="button" aria-pressed="false" data-filter="Preprints">Preprints</button>
+          <button type="button" aria-pressed="true" data-filter="All">All <span>9</span></button>
+          <button type="button" aria-pressed="false" data-filter="Journals">Journals <span>4</span></button>
+          <button type="button" aria-pressed="false" data-filter="Conferences">Conferences <span>3</span></button>
+          <button type="button" aria-pressed="false" data-filter="Preprints">Preprints <span>2</span></button>
         </div>
       </div>
       <div class="visually-hidden" role="status" id="result-count"></div>
-      <ul class="papers"><li class="paper" data-group="Preprints">
-        <div class="venue"><span>Preprint</span> 2026</div>
-        <div><h3>MapSelect: Mapping Preservation and Adapter Selection for Continual Multimodal Instruction Tuning</h3><p class="authors"><a href="https://openreview.net/profile?id=~qian_feng1"><strong>Qian Feng</strong></a>, <a href="https://openreview.net/profile?id=~Xiyang_Du1">Xiyang Du</a>, <a href="https://openreview.net/profile?id=~Zhikai_Chen2">Zhikai Chen</a>, <a href="https://openreview.net/profile?id=~Chao_Zhang19">Chao Zhang</a>, <a href="https://openreview.net/profile?id=~Hanbin_Zhao1">Hanbin Zhao</a>, <a href="https://openreview.net/profile?id=~Peng_Zhang62">Peng Zhang</a>, <a href="https://openreview.net/profile?id=~Hui_Qian1">Hui Qian</a></p></div>
-      </li>
-<li class="paper" data-group="Journals">
-        <div class="venue"><span>IJCV</span> 2026</div>
-        <div><h3><a href="https://arxiv.org/pdf/2611.19213">Incremental Learning of Vision-Language Models via Task Subspace Projection and Dynamic LoRA</a></h3><p class="authors">Hao Fu, <strong>Qian Feng</strong>, Hanbin Zhao, Jiahua Dong, Xu Tan, Lina Wei, Chao Zhang, Hui Qian</p><div class="resources"><a href="https://arxiv.org/pdf/2611.19213">PDF <span aria-hidden="true">↗</span></a></div></div>
-      </li>
-<li class="paper" data-group="Journals">
-        <div class="venue"><span>IJCV</span> 2026</div>
-        <div><h3>CMCT-G: Cross-Modal Continual Unlearning with Modality and Task-Level Guidance</h3><p class="authors"><strong>Qian Feng</strong>, Wenhu Zhang, Yiming Wu, Jingzhou Chen, Lina Wei, Jiahua Dong, Chao Zhang, Hanbin Zhao, Hui Qian</p><div class="resources"><a href="https://github.com/RAIAN08/CMCT-G">Code <span aria-hidden="true">↗</span></a></div></div>
-      </li>
-<li class="paper" data-group="Journals">
-        <div class="venue"><span>IJCV</span> 2026</div>
-        <div><h3><a href="https://arxiv.org/pdf/2501.15562">CE-SDWV: Effective and Efficient Concept Erasure for Text-to-Image Diffusion Models via a Semantic-Driven Word Vocabulary</a></h3><p class="authors">Jiahang Tu, <strong>Qian Feng</strong>, Jiahua Dong, Hanbin Zhao, Chao Zhang, Nicu Sebe, Hui Qian</p><div class="resources"><a href="https://arxiv.org/pdf/2501.15562">PDF <span aria-hidden="true">↗</span></a><a href="https://github.com/RAIAN08/CE-SDWV">Code <span aria-hidden="true">↗</span></a></div></div>
-      </li>
-<li class="paper" data-group="Preprints">
-        <div class="venue"><span>arXiv</span> 2026</div>
-        <div><h3><a href="https://openreview.net/forum?id=JCIrHNI94n">REDI-Match: Rotation-Equivariant Distillation for Efficient and Robust Dense Matching</a></h3><p class="authors">Yinji Ge, Guixu Zheng, Wulong Guo, <strong>Qian Feng</strong>, Xu Wu, Kai Zhou, Xinyuan Liu, Fei Xing</p><div class="resources"><a href="https://openreview.net/forum?id=JCIrHNI94n">OpenReview <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2606.24330">arXiv <span aria-hidden="true">↗</span></a></div></div>
-      </li>
-<li class="paper" data-group="Conferences">
-        <div class="venue"><span>ICCV</span> 2025</div>
-        <div><h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Feng_FG-OrIU_Towards_Better_Forgetting_via_Feature-Gradient_Orthogonality_for_Incremental_Unlearning_ICCV_2025_paper.html">FG-OrIU: Towards Better Forgetting via Feature-Gradient Orthogonality for Incremental Unlearning</a></h3><p class="authors"><strong>Qian Feng</strong>, Jiahang Tu, Mintong Kang, Hanbin Zhao, Chao Zhang, Hui Qian</p><div class="resources"><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Feng_FG-OrIU_Towards_Better_Forgetting_via_Feature-Gradient_Orthogonality_for_Incremental_Unlearning_ICCV_2025_paper.html">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/RAIAN08/FG-OrIU">Code <span aria-hidden="true">↗</span></a></div></div>
-      </li>
-<li class="paper" data-group="Journals">
-        <div class="venue"><span>TCSVT</span> 2025</div>
-        <div><h3><a href="https://arxiv.org/abs/2407.03813">PECTP: Parameter-Efficient Cross-Task Prompts for Incremental Vision Transformer</a></h3><p class="authors"><strong>Qian Feng</strong>, Hanbin Zhao, Chao Zhang, Jiahua Dong, Henghui Ding, Yu-Gang Jiang, Hui Qian</p><div class="resources"><a href="https://arxiv.org/abs/2407.03813">arXiv <span aria-hidden="true">↗</span></a><a href="https://github.com/RAIAN08/PECTP">Code <span aria-hidden="true">↗</span></a></div></div>
-      </li>
-<li class="paper" data-group="Conferences">
-        <div class="venue"><span>NeurIPS</span> 2024</div>
-        <div><h3><a href="https://arxiv.org/abs/2409.18860">LW2G: Learning Whether to Grow for Prompt-based Continual Learning</a></h3><p class="authors"><strong>Qian Feng</strong>, Da-Wei Zhou, Hanbin Zhao, Chao Zhang, Jiahua Dong, Dengxin Dai, Hui Qian</p><div class="resources"><a href="https://arxiv.org/abs/2409.18860">arXiv <span aria-hidden="true">↗</span></a><a href="https://github.com/RAIAN08/LW2G">Code <span aria-hidden="true">↗</span></a></div></div>
-      </li></ul>
+
+      <ul class="papers">
+        <li class="paper" data-group="Preprints">
+          <div class="venue"><span>Preprint</span> <time>2026</time></div>
+          <div class="paper-main">
+            <h3><a href="https://openreview.net/forum?id=ZkLzUdeAlu">Recursive Self-Verification: Progressive Binary Verification for Language Model Self-Evolution</a></h3>
+            <p class="authors"><a href="https://openreview.net/profile?id=~Tingsong_Li1">Tingsong Li</a>, <a href="https://openreview.net/profile?id=~Zhikai_Chen2">Zhikai Chen</a>, <a href="https://openreview.net/profile?id=~qian_feng1"><strong>Qian Feng</strong></a>, <a href="https://openreview.net/profile?id=~Yanan_Wang10">Yanan Wang</a>, <a href="https://openreview.net/profile?id=~Xueyang_Fu1">Xueyang Fu</a></p>
+            <div class="resources">
+              <a href="https://openreview.net/forum?id=ZkLzUdeAlu">OpenReview <span aria-hidden="true">↗</span></a>
+              <a href="https://openreview.net/pdf?id=ZkLzUdeAlu">PDF <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper" data-group="Preprints">
+          <div class="venue"><span>Preprint</span> <time>2026</time></div>
+          <div class="paper-main">
+            <h3>MapSelect: Mapping Preservation and Adapter Selection for Continual Multimodal Instruction Tuning</h3>
+            <p class="authors"><a href="https://openreview.net/profile?id=~qian_feng1"><strong>Qian Feng</strong></a>, <a href="https://openreview.net/profile?id=~Xiyang_Du1">Xiyang Du</a>, <a href="https://openreview.net/profile?id=~Zhikai_Chen2">Zhikai Chen</a>, <a href="https://openreview.net/profile?id=~Chao_Zhang19">Chao Zhang</a>, <a href="https://openreview.net/profile?id=~Hanbin_Zhao1">Hanbin Zhao</a>, <a href="https://openreview.net/profile?id=~Peng_Zhang62">Peng Zhang</a>, <a href="https://openreview.net/profile?id=~Hui_Qian1">Hui Qian</a></p>
+          </div>
+        </li>
+
+        <li class="paper" data-group="Journals">
+          <div class="venue"><span>IJCV</span> <time>2026</time></div>
+          <div class="paper-main">
+            <h3><a href="https://arxiv.org/pdf/2611.19213">Incremental Learning of Vision-Language Models via Task Subspace Projection and Dynamic LoRA</a></h3>
+            <p class="authors">Hao Fu, <strong>Qian Feng</strong>, Hanbin Zhao, Jiahua Dong, Xu Tan, Lina Wei, Chao Zhang, Hui Qian</p>
+            <div class="resources">
+              <a href="https://arxiv.org/pdf/2611.19213">PDF <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper" data-group="Journals">
+          <div class="venue"><span>IJCV</span> <time>2026</time></div>
+          <div class="paper-main">
+            <h3>CMCT-G: Cross-Modal Continual Unlearning with Modality and Task-Level Guidance</h3>
+            <p class="authors"><strong>Qian Feng</strong>, Wenhu Zhang, Yiming Wu, Jingzhou Chen, Lina Wei, Jiahua Dong, Chao Zhang, Hanbin Zhao, Hui Qian</p>
+            <div class="resources">
+              <a href="https://github.com/RAIAN08/CMCT-G">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper" data-group="Journals">
+          <div class="venue"><span>IJCV</span> <time>2026</time></div>
+          <div class="paper-main">
+            <h3><a href="https://arxiv.org/pdf/2501.15562">CE-SDWV: Effective and Efficient Concept Erasure for Text-to-Image Diffusion Models via a Semantic-Driven Word Vocabulary</a></h3>
+            <p class="authors">Jiahang Tu, <strong>Qian Feng</strong>, Jiahua Dong, Hanbin Zhao, Chao Zhang, Nicu Sebe, Hui Qian</p>
+            <div class="resources">
+              <a href="https://arxiv.org/pdf/2501.15562">PDF <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/RAIAN08/CE-SDWV">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper" data-group="Conferences">
+          <div class="venue"><span>AAAI</span> <time>2026</time></div>
+          <div class="paper-main">
+            <h3><a href="https://openreview.net/forum?id=JCIrHNI94n">REDI-Match: Rotation-Equivariant Distillation for Efficient and Robust Dense Matching</a></h3>
+            <p class="authors">Yinji Ge, Guixu Zheng, Wulong Guo, <strong>Qian Feng</strong>, Xu Wu, Kai Zhou, Xinyuan Liu, Fei Xing</p>
+            <div class="resources">
+              <a href="https://openreview.net/forum?id=JCIrHNI94n">OpenReview <span aria-hidden="true">↗</span></a>
+              <a href="https://arxiv.org/abs/2606.24330">arXiv <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper" data-group="Conferences">
+          <div class="venue"><span>ICCV</span> <time>2025</time></div>
+          <div class="paper-main">
+            <h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Feng_FG-OrIU_Towards_Better_Forgetting_via_Feature-Gradient_Orthogonality_for_Incremental_Unlearning_ICCV_2025_paper.html">FG-OrIU: Towards Better Forgetting via Feature-Gradient Orthogonality for Incremental Unlearning</a></h3>
+            <p class="authors"><strong>Qian Feng</strong>, Jiahang Tu, Mintong Kang, Hanbin Zhao, Chao Zhang, Hui Qian</p>
+            <div class="resources">
+              <a href="https://openaccess.thecvf.com/content/ICCV2025/html/Feng_FG-OrIU_Towards_Better_Forgetting_via_Feature-Gradient_Orthogonality_for_Incremental_Unlearning_ICCV_2025_paper.html">Paper <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/RAIAN08/FG-OrIU">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper" data-group="Journals">
+          <div class="venue"><span>TCSVT</span> <time>2025</time></div>
+          <div class="paper-main">
+            <h3><a href="https://arxiv.org/abs/2407.03813">PECTP: Parameter-Efficient Cross-Task Prompts for Incremental Vision Transformer</a></h3>
+            <p class="authors"><strong>Qian Feng</strong>, Hanbin Zhao, Chao Zhang, Jiahua Dong, Henghui Ding, Yu-Gang Jiang, Hui Qian</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2407.03813">arXiv <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/RAIAN08/PECTP">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper" data-group="Conferences">
+          <div class="venue"><span>NeurIPS</span> <time>2024</time></div>
+          <div class="paper-main">
+            <h3><a href="https://arxiv.org/abs/2409.18860">LW2G: Learning Whether to Grow for Prompt-based Continual Learning</a></h3>
+            <p class="authors"><strong>Qian Feng</strong>, Da-Wei Zhou, Hanbin Zhao, Chao Zhang, Jiahua Dong, Dengxin Dai, Hui Qian</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2409.18860">arXiv <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/RAIAN08/LW2G">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+      </ul>
     </section>
-    <div class="personal"><div class="wrap details">
-      <section id="service" aria-labelledby="service-heading"><h2 id="service-heading">Academic service</h2>
-        <dl><dt>Conference reviewer</dt><dd>ICCV 2025, ICLR 2025 &amp; 2026, NeurIPS 2026, AAAI 2026 &amp; 2027</dd>
-        <dt>Journal reviewer</dt><dd>IEEE TIP, IJCV, IEEE TCSVT, JMLR</dd></dl>
+
+    <div class="personal wrap details">
+      <section class="card" id="service" aria-labelledby="service-heading">
+        <h2 id="service-heading">Academic Service</h2>
+        <dl>
+          <dt>Conference Reviewer</dt>
+          <dd>ICCV 2025, ICLR 2025 &amp; 2026, NeurIPS 2026, AAAI 2026 &amp; 2027</dd>
+          <dt>Journal Reviewer</dt>
+          <dd>IEEE TIP, IJCV, IEEE TCSVT, JMLR</dd>
+        </dl>
       </section>
-      <section id="interests" aria-labelledby="interests-heading"><h2 id="interests-heading">Outside research</h2>
+      <section class="card" id="interests" aria-labelledby="interests-heading">
+        <h2 id="interests-heading">Outside Research</h2>
         <p>Away from my desk, I enjoy playing badminton, taking photographs, and swimming.</p>
       </section>
-    </div></div>
+    </div>
   </main>
-  <footer class="wrap"><span>© 2026 Qian Feng</span><a href="#top">Back to top ↑</a></footer>
+
+  <footer class="wrap">
+    <span>© 2026 Qian Feng · Zhejiang University</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </body>
 </html>
